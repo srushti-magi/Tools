@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #d5d5d9;
+}
+
+.app {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #1f2fa3;
+  color: rgb(245, 237, 237);
+  min-height: 80vh;
+  padding: 6px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 0px 0;
+  cursor: pointer;
+}
+
+/* Main */
+.main {
+  flex: 1;
+}
+
+/* Heading */
+.header {
+  background: #1f2fa3;
+  color: rgb(244, 237, 237);
+  padding: 50px 20px 120px;
+  text-align: center;
+}
+
+.header1 {
+  background: #1f2fa3;
+  color: rgb(247, 241, 241);
+  padding: 10px 10px 10px;
+  text-align: center;
+}
+
+
+/* Calculator */
+.calculator {
+  background: rgb(237, 233, 233);
+  max-width: 900px;
+  margin: -80px auto 40px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.field {
+  flex: 1;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+}
+
+/* Result */
+.result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.result-box {
+  text-align: center;
+}
+
+.symbol {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.sidebar a {
+  color: rgb(238, 228, 228);
+  text-decoration: none;
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.sidebar a.active {
+  background: #2563eb;
+}
